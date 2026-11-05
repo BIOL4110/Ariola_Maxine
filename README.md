@@ -9,4 +9,5 @@ My first edit to my readme
 
 [link to worksheet A03](https://github.com/BIOL4110/Ariola_Maxine/blob/main/Worksheet%20A3.ipynb)
 
+[link to worksheet A04](https://github.com/BIOL4110/Ariola_Maxine/blob/main/Worksheet%20A4.ipynb)
 
