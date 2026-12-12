@@ -11,17 +11,26 @@ Now at the end of this semester, I can now say I am more comfortable with workin
 
 \`\`\`r
 
-Penguins\_long \<- penguins \|\>   
-  pivot\_longer(   
-    cols \= c(bill\_length\_mm, bill\_depth\_mm,   
-             body\_mass\_g, flipper\_length\_mm),   
-    names\_to \= "measurement\_type",   
-    values\_to \= "value"   
-  )   
-   
-penguins\_long \|\>   
-  ggplot(aes(x \= species, y \= value, fill \= species)) \+   
-  geom\_boxplot(alpha \= 0.7) \+   
+penguins\_long \<- penguins \|\>
+
+  pivot\_longer(
+
+    cols \= c(bill\_length\_mm, bill\_depth\_mm,
+
+             body\_mass\_g, flipper\_length\_mm),
+
+    names\_to \= "measurement\_type",
+
+    values\_to \= "value"
+
+  )
+
+penguins\_long \|\>
+
+  ggplot(aes(x \= species, y \= value, fill \= species)) \+
+
+  geom\_boxplot(alpha \= 0.7) \+
+
   facet\_wrap(\~measurement\_type, scales \= "free")
 
 \`\`\`
