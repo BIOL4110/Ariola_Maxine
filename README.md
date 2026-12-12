@@ -13,7 +13,7 @@ My first edit to my readme
 
 [link to worksheet A05](https://github.com/BIOL4110/Ariola_Maxine/blob/main/Worksheet%20A5.ipynb)
 
-
+[link to Reflection](https://github.com/BIOL4110/Ariola_Maxine/blob/main/BIOL%204110_Reflection%20(2).md)
 
 ## Q1) Reflection Snippet
 
